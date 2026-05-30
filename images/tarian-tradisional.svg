@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d6efd" />
+      <stop offset="100%" stop-color="#6610f2" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" fill="url(#bg)" />
+  <circle cx="200" cy="120" r="40" fill="#ffc107" />
+  <path d="M240 100 Q290 90 320 140 T370 130" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+  <path d="M240 140 Q280 160 310 160 T360 140" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" />
+  <rect x="430" y="80" width="16" height="80" rx="8" fill="#fff" />
+  <rect x="380" y="100" width="60" height="16" rx="8" fill="#fff" transform="rotate(-20 410 108)" />
+  <rect x="455" y="100" width="60" height="16" rx="8" fill="#fff" transform="rotate(20 485 108)" />
+  <path d="M530 120 Q560 90 600 110 Q630 125 650 100" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" />
+  <text x="450" y="190" fill="#fff" font-family="Arial, sans-serif" font-size="30" font-weight="700">Tari Tradisional</text>
+</svg>

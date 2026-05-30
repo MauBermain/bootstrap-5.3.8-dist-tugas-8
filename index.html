@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Blog Budaya Indonesia</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #f8f9fa;
+            }
+            .hero {
+                background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+                color: #fff;
+            }
+            .hero h1,
+            .hero p {
+                text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+            }
+            .card-img-top {
+                height: 220px;
+                object-fit: cover;
+            }
+            .feature-card {
+                border: 0;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+                transition: transform 0.25s ease;
+            }
+            .feature-card:hover {
+                transform: translateY(-4px);
+            }
+            .section-title {
+                letter-spacing: 0.08em;
+            }
+        </style>
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">Budaya Kita</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"
+                    aria-controls="navMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a
+                                class="nav-link active"
+                                aria-current="page"
+                                href="#home"
+                                >Home</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#budaya">Budaya</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#artikel">Artikel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#kontak">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero py-5" id="home">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h1 class="display-5 fw-bold">
+                            Menjelajahi Warisan Budaya Indonesia
+                        </h1>
+                        <p class="lead">
+                            Blog informatif yang menghadirkan cerita, gambar,
+                            dan ragam budaya dari berbagai daerah untuk generasi
+                            muda dan wisatawan.
+                        </p>
+                        <div class="d-grid gap-2 d-sm-flex align-items-center">
+                            <a
+                                href="#budaya"
+                                class="btn btn-light btn-lg me-sm-3"
+                                >Lihat Budaya</a
+                            >
+                            <a
+                                href="#artikel"
+                                class="btn btn-outline-light btn-lg"
+                                >Baca Artikel</a
+                            >
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mt-4 mt-lg-0">
+                        <div class="card bg-white text-dark border-0 shadow-sm">
+                            <img
+                                src="images/hero-tradisi.svg"
+                                class="card-img-top"
+                                alt="Kekayaan Tradisi"
+                            />
+                            <div class="card-body">
+                                <h5 class="card-title">Kekayaan Tradisi</h5>
+                                <p class="card-text">
+                                    Jelajahi tarian, musik, dan ritual khas
+                                    nusantara dalam sajian yang mudah dibaca.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="py-5">
+            <section class="container mb-5" id="budaya">
+                <div class="text-center mb-4">
+                    <span class="text-uppercase text-primary section-title"
+                        >Sorotan Budaya</span
+                    >
+                    <h2 class="mt-2">Budaya Lokal Dalam Visual</h2>
+                    <p class="text-muted">
+                        Contoh budaya Indonesia dalam gaya modern responsif.
+                        Temukan cerita di setiap gambar.
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <img
+                                src="images/rumah-adat.svg"
+                                class="card-img-top"
+                                alt="Rumah Adat"
+                            />
+                            <div class="card-body">
+                                <h5 class="card-title">Rumah Adat</h5>
+                                <p class="card-text">
+                                    Arsitektur tradisional yang berbeda tiap
+                                    daerah, dari Toraja hingga Jawa dan Bali.
+                                </p>
+                                <a href="#" class="btn btn-primary">Detail</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <img
+                                src="images/kuliner-nusantara.svg"
+                                class="card-img-top"
+                                alt="Makanan Tradisional"
+                            />
+                            <div class="card-body">
+                                <h5 class="card-title">Kuliner Nusantara</h5>
+                                <p class="card-text">
+                                    Ragam rasa lokal yang kaya dan menggugah,
+                                    dari rendang sampai pempek.
+                                </p>
+                                <a href="#" class="btn btn-primary"
+                                    >Jelajah Makanan</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <img
+                                src="images/tarian-tradisional.svg"
+                                class="card-img-top"
+                                alt="Tari Tradisional"
+                            />
+                            <div class="card-body">
+                                <h5 class="card-title">Tarian Tradisional</h5>
+                                <p class="card-text">
+                                    Gerakan dan kostum yang memukau,
+                                    melambangkan cerita rakyat dan
+                                    spiritualitas.
+                                </p>
+                                <a href="#" class="btn btn-primary"
+                                    >Lihat Tarian</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white py-5" id="artikel">
+                <div class="container">
+                    <div class="row align-items-center gy-4">
+                        <div class="col-lg-6">
+                            <h3>Artikel Terbaru</h3>
+                            <p class="text-muted">
+                                Baca tulisan terbaru tentang budaya, sejarah,
+                                dan perkembangan kreatif masing-masing suku di
+                                Indonesia.
+                            </p>
+                            <ul class="list-group list-group-flush mb-3">
+                                <li class="list-group-item">
+                                    1. Tradisi Upacara Adat yang Menarik
+                                </li>
+                                <li class="list-group-item">
+                                    2. Seni Batik dan Makna Motifnya
+                                </li>
+                                <li class="list-group-item">
+                                    3. Festival Musik dan Tari Lokal
+                                </li>
+                            </ul>
+                            <a
+                                href="#kontak"
+                                class="btn btn-outline-primary btn-lg"
+                                >Hubungi Penulis</a
+                            >
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card border-0 shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        Temukan Rekomendasi Destinasi
+                                    </h5>
+                                    <p class="card-text">
+                                        Dapatkan inspirasi perjalanan budaya
+                                        yang cocok untuk liburan keluarga maupun
+                                        pelajar.
+                                    </p>
+                                    <div class="row g-3">
+                                        <div class="col-6">
+                                            <div
+                                                class="p-3 bg-light rounded text-center"
+                                            >
+                                                <strong>5+</strong>
+                                                <p class="mb-0">Destinasi</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div
+                                                class="p-3 bg-light rounded text-center"
+                                            >
+                                                <strong>100%</strong>
+                                                <p class="mb-0">Asli Lokal</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-dark text-light py-4" id="kontak">
+            <div class="container text-center">
+                <p class="mb-1">Blog Budaya Indonesia &copy; 2026</p>
+                <p class="small mb-0">
+                    Ikuti kami untuk inspirasi budaya dan informasi terbaru.
+                </p>
+            </div>
+        </footer>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
